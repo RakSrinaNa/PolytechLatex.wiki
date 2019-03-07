@@ -1,0 +1,3 @@
+# Dessiner en LaTeX
+
+La classe de document `polytech` inclut le package [`tikz`](https://www.ctan.org/pkg/pgf). Ce package permet entre autre de réaliser des dessins en LaTeX et si vous le complétez avec d'[autres packages](https://www.ctan.org/topic/pgf-tikz), vous pouvez réaliser facilement des graphiques de données, des circuits électriques, des tracés de courbes, des diagrammes UML...
