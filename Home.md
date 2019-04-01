@@ -24,6 +24,7 @@ Cette page est le manuel d'utilisation de la classe de document LaTeX ```polytec
   * [Les polices de caractères](Fonts)
   * [Dessiner en LaTeX](Draw)
   * [Diagrammes UML avec plantuml](PlantUml)
+  * [Modifications de Thomas Couchoud](Couchoud)
 * Finaliser son document :
   * [Les overfullbox](Overfullbox)
   * [Préparation de la version finale de votre document](Finalization)
