@@ -8,6 +8,10 @@ Si MikTeX est installée en version complète alors le programme `biber` est dé
 
 Si ce n'est pas le cas, il vous suffit d'utiliser l'installateur de packages de MikTeX afin installer `biber`. 
 
+## Mises à jour
+
+Penser à effectuer la mise à jour de packages dans l'onglet `Updates` de l'utilitaire de configuration. 
+
 ## Remarque importante
 
 La distribution MiKTeX installée contient les outils de base nécessaire pour la compilation/conversion des documents LaTeX. Si un package LaTeX non disponible sur votre machine est nécessaire à la compilation du document, MiKTeX vous proposera de le télécharger automatiquement via une boite de dialogue. Il est possible de télécharger automatiquement les packages en changeant la configuration:
