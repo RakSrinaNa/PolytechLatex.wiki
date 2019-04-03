@@ -1,6 +1,6 @@
 # Présentation de codes sources
 
-Pour insérer du code dans votre document, vous avez à disposition le package \latexcode{listings}. Ce package est très riche en possibilités, il vous est fortement recommandé de consulter sa documentation si vous souhaitez l'exploiter en profondeur et aller au delà des commandes présentées ci-après. La classe de document `polytech` nécessite une version récente du package (cf. [Mise à jours de package LaTeX](LaTeXPackageUpdate)). 
+Pour insérer du code dans votre document, vous avez à disposition le package \latexcode{listings}. Ce package est très riche en possibilités, il vous est fortement recommandé de consulter sa documentation si vous souhaitez l'exploiter en profondeur et aller au delà des commandes présentées ci-après. La classe de document `polytech` nécessite une version récente du package (cf. [Mise à jours de package LaTeX](Tools/LaTeX)). 
 
 ## Commandes simplifiées
 
