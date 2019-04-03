@@ -20,7 +20,7 @@ La commande `\student` doit être répétée autant de fois qu'il y a d'auteur d
 
 Pour le prénom et le nom, vous devez prendre soin d'utiliser les majuscules de façon appropriées.
 
-Dans de nombreux cas, le grade peut être déterminé automatiquement grâce à l'utilisation de `\typereport` (cf. [Définir le type de rapport](Typereport)). Dans ce cas, il n'est pas nécessaire de le préciser. S'il est nécessaire de préciser le grade, `grade` devra prendre l'une des valeurs suivantes :
+Dans de nombreux cas, le grade peut être déterminé automatiquement grâce à l'utilisation de `\typereport` (cf. [Définir le type de rapport](LaTeX/Typereport)). Dans ce cas, il n'est pas nécessaire de le préciser. S'il est nécessaire de préciser le grade, `grade` devra prendre l'une des valeurs suivantes :
 
 - `peip1`, `peip2`
 - `dae3`, `dae4`, `dae5` 
@@ -42,7 +42,7 @@ La commande `\academicsupervisor` doit être répétée autant de fois qu'il y a
 
 Pour le prénom et le nom, vous devez prendre soin d'utiliser les majuscules de façon appropriées.
 
-Dans de nombreux cas, l'affiliation du tuteur peut être déterminée automatiquement grâce à l'utilisation de `\typereport` (cf. [Définir le type de rapport](Typereport)). Dans ce cas, il n'est pas nécessaire de le préciser. S'il est nécessaire de préciser l'affiliation, `affiliation` devra prendre l'une des valeurs suivantes :
+Dans de nombreux cas, l'affiliation du tuteur peut être déterminée automatiquement grâce à l'utilisation de `\typereport` (cf. [Définir le type de rapport](LaTeX/Typereport)). Dans ce cas, il n'est pas nécessaire de le préciser. S'il est nécessaire de préciser l'affiliation, `affiliation` devra prendre l'une des valeurs suivantes :
 
 - `dae` : Département Aménagement et Environnement
 - `dee` : Département Electronique et Energie
