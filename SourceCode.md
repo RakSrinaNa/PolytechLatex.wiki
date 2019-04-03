@@ -93,6 +93,8 @@ Les langages pour lesquels les commandes simplifiées ont été définies sont
 | Scilab | scilab |
 | Matlab | matlab |
 | LaTeX | latex |
+| JSON | json |
+| CSV | csv |
 
 Le package `listings` supporte de nombreux langages et vous pouvez même définir les règles de mise en forme pour votre propre langage (cf. manuel de listings).
 
