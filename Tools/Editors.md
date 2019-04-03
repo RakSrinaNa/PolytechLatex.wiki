@@ -9,5 +9,4 @@ Pour éditer vos documents LaTeX, de nombreuses possibilités vous sont offertes
   - Texworks
   - les éditeurs de texte : notepad, notepad++, gedit, kate...
 - les éditeurs en ligne (non recommandé) :
-  - [ShareLaTeX](https://fr.sharelatex.com/)
   - [Overleaf](https://www.overleaf.com/)
