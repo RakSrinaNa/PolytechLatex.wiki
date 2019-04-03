@@ -10,7 +10,7 @@ Si ce n'est pas le cas, il vous suffit d'utiliser l'installateur de packages de 
 
 ## Mises à jour
 
-Penser à effectuer la mise à jour de packages dans l'onglet `Updates` de l'utilitaire de configuration. 
+Pensez à effectuer la mise à jour de packages dans l'onglet `Updates` de l'utilitaire de configuration. 
 
 ## Remarque importante
 
