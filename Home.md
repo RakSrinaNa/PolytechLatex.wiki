@@ -19,7 +19,6 @@ Cette page est le manuel d'utilisation de la classe de document LaTeX ```polytec
   * [Les algorithmes](Algorithms)
   * [Les posters](Posters)
   * [Glossaire et acronyme](Glossaries)
-  * [Index](Indexing)
   * [Les polices de caractères](Fonts)
   * [Dessiner en LaTeX](Draw)
   * [Modifications de Thomas Couchoud](Couchoud)
