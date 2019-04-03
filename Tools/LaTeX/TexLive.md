@@ -26,18 +26,9 @@ Pour installer la distribution complète de TexLive sur votre système, il vous 
 sudo apt-get install texlive-full 
 ```
 
-### Bug de TexLive vs `biber` sous Ubuntu 16.04
+### Biber
 
-Tant que le bug [biber removes texlive-bibtex-extra](https://bugs.launchpad.net/ubuntu/+source/biber/+bug/1565842) n'est pas résolu, vous ne pouvez pas installer `biber` (donc BibLaTeX) par le gestionnaire de programmes d'Ubuntu. A la place, vous pouvez utiliser les commandes suivantes :
-```shell
-which wget || sudo apt-get install wget
-wget https://sourceforge.net/projects/biblatex-biber/files/biblatex-biber/2.4/binaries/Linux/biber-linux_x86_64.tar.gz/download -O biber.tar.gz
-tar -xvzf biber.tar.gz 
-sudo mv biber /usr/bin/
-rm biber.tar.gz
-```
-
-Lorsque le bug sera résolu, vous pourrez installer `biber` par la commande :
+Pour installer `biber` il vous suffit de saisir la commande suivante dans une console (`gnome-terminal`, `konsole`, `xterm`...)  :
 ```shell
 sudo apt-get install biber
 ```
