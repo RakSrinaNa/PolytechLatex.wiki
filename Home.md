@@ -13,7 +13,6 @@ Cette page est le manuel d'utilisation de la classe de document LaTeX ```polytec
   * [La bibliographie et la Webographie](Bibliography)
   * [Les mails, adresses web et URL en général](URL)
   * [Les mathématiques](Math)
-  * [Les tableaux avec ```tabu```](Tabu)
   * [Le mode paysage](Landscape)
   * [Les commentaires](Comment)
   * [Les images](Images)
