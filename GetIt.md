@@ -1,6 +1,6 @@
 # Obtenir la classe de document `polytech`
 
-Vous pouvez obtenir la classe de document `polytech` [ici](https://static.projectsforge.org/gitlab/polytech/polytech/).
+Vous pouvez obtenir la classe de document `polytech` [ici](https://gitlab.com/MrCraftCod/polytechlatex/tags).
 
 Au fur et à mesure de l'amélioration des styles et des corrections de bugs, une nouvelle version sera mise à disposition. Pensez à vérifier régulièrement si vous utilisez bien la dernière version.
 
