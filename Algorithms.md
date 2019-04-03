@@ -31,3 +31,5 @@ Un exemple :
 	\end{algorithmic}
 \end{algorithm}
 ```
+
+![texstudio_j8MAVDwRJb](uploads/3b02fb536e17f272ea6022cca427ad10/texstudio_j8MAVDwRJb.png)
