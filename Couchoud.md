@@ -53,7 +53,12 @@ Le package [tabularx](https://ctan.org/pkg/tabularx?lang=en) a été ajouté et 
 Ajout des commandes `\todoo{message}` et `\todooi{message}`.
 
 # Code
-Ajout des languages `css` et `json`.
+Ajout des languages suivants:
+*  css
+*  json
+*  text
+*  yaml
+*  js
 
 # Divers
 `\abs{xxx}` pour les valeurs absolues.
