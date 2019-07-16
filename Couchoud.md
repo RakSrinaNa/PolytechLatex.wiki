@@ -78,3 +78,11 @@ Ajout des languages suivants:
 `\cqfd`
 
 Sets mathématiques `\rr` `\kk` `\cc` `\nn` `\zz`
+
+# Blocs d'infos
+
+`\begin{info}{}BLABLA\end{info}`
+
+`\begin{warn}{}BLABLA\end{warn}`
+
+`\begin{important}BLABLA\end{important}`
