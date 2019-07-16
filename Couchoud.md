@@ -59,6 +59,7 @@ Ajout des languages suivants:
 *  text
 *  yaml
 *  js
+*  docker
 
 # Divers
 `\abs{xxx}` pour les valeurs absolues.
