@@ -87,3 +87,7 @@ Sets mathématiques `\rr` `\kk` `\cc` `\nn` `\zz`
 `\begin{warn}{}BLABLA\end{warn}`
 
 `\begin{important}BLABLA\end{important}`
+
+# Option de classe
+
+Ajout de l'option `noimg` pour retirer les blocs de code et images ajoutées avec \img.
